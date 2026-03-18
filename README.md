@@ -1,2 +1,2 @@
 # dc415-site
-Proto-site
+Come and visit us every Second Thursday
